@@ -14,7 +14,7 @@ TAURO is an **intelligent maritime report analysis system** designed to automate
 
 ## 🏗️ **System Architecture**
 
-### **📊 Complete Data Flow:**
+### *Complete Data Flow:**
 ```
 Excel File → Cellmap → Header + Events + Notes → Analysis → Complete Chatbot
     ↓         ↓         ↓         ↓         ↓         ↓
