@@ -3,7 +3,7 @@
 ## 🎯 **Project Overview**
 TAURO is an **intelligent maritime report analysis system** designed to automate the processing of maritime inspection reports. It extracts, analyzes, and provides intelligent insights from Excel-based maritime reports through a modern web interface and specialized AI chatbot.
 
-### **🎯 Main Objectives:**
+### *Main Objectives:**
 - **Automate extraction** of maritime inspection data from Excel reports
 - **Provide intelligent analysis** of operational events and conditions
 - **Offer specialized chatbot** for specific queries
